@@ -1,0 +1,3 @@
+Welcome to the my-software-interfacing wiki!
+
+I am creating a desktop application with C# using .NET for communicating with a BM800 Hematology analyzer machine with the broad plan of doing the same with other lab machines. The connection is maintained through a Serial RS232 port and there are other machines that uses TCP/IP so have included that functionality also. The data from the machine is processed and test results are sorted and updated to the database. Currently the machine I'm working on is just one way communication so just fetch the data and process it. There are other machines that requires two way communication which we will deal with later
